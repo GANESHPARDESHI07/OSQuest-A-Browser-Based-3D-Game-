@@ -1,0 +1,37 @@
+{
+  "name": "cs-universe-os",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CS Universe — First-Person 3D Educational Game & Operating Systems Simulation Platform powered by Three.js (WebGL2 GPU) and Rapier 3D.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "validate:versions": "tsx scripts/check-versions.ts",
+    "validate:assets": "tsx scripts/validate-assets.ts",
+    "validate:content": "tsx scripts/validate-content.ts",
+    "validate:all": "npm run validate:versions && npm run validate:assets && npm run validate:content && npm run typecheck && npm run test"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.21.0",
+    "@fontsource/inter": "5.3.2",
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "@fontsource/rajdhani": "5.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@types/node": "22.15.3",
+    "@types/three": "0.187.0",
+    "jsdom": "26.1.0",
+    "tsx": "4.23.16",
+    "typescript": "7.0.2",
+    "vite": "8.4.4",
+    "vitest": "5.1.2"
+  }
+}

@@ -1,0 +1,31 @@
+[project]
+name = "cs-universe-os"
+version = "1.0.0"
+
+[runtime]
+node = "22.23.5"
+npm = "10.9.9"
+
+[frontend]
+typescript = "7.0.2"
+vite = "8.4.4"
+three = "0.187.0"
+types_three = "0.187.0"
+font_rajdhani = "5.3.1"
+font_inter = "5.3.2"
+font_jetbrains_mono = "5.3.1"
+
+[physics]
+rapier3d = "0.21.0"
+
+[testing]
+vitest = "5.1.2"
+playwright = "1.66.0"
+jsdom = "26.1.0"
+
+[tooling]
+tsx = "4.23.16"
+types_node = "22.15.3"
+
+[modules]
+operating_systems = "1.0.0"
